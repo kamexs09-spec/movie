@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/movie/static/css/main.4c6f2228.css",
+    "main.js": "/movie/static/js/main.b62a17e5.js",
+    "static/media/movie01.png": "/movie/static/media/movie01.1eee44f6516c964b060b.png",
+    "static/media/logo-YTS.svg": "/movie/static/media/logo-YTS.c3a0d7688e41e10b070f49d6bec1dde5.svg",
+    "index.html": "/movie/index.html",
+    "main.4c6f2228.css.map": "/movie/static/css/main.4c6f2228.css.map",
+    "main.b62a17e5.js.map": "/movie/static/js/main.b62a17e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c6f2228.css",
+    "static/js/main.b62a17e5.js"
+  ]
+}
